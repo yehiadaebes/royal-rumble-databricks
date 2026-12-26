@@ -1,0 +1,32 @@
+
+Draw	Entrant	Brand/Status	Order	Eliminated by	Time	Elimination(s)
+1	Charlotte Flair	SmackDown	23	Lash Legend	59:49	2
+2	Alexa Bliss	SmackDown	5	Charlotte Flair	13:29	0
+3	Kiana James	SmackDown	9	Raquel Rodriguez	27:30	0
+4	Nia Jax	SmackDown	4	Charlotte Flair	09:29	0
+5	Ivy Nile	Raw	3	Jordynne Grace	06:24	0
+6	Lola Vice	NXT	1	Jordynne Grace	04:32	0
+7	Candice LeRae	SmackDown	2	Jordynne Grace	02:13	0
+8	Jordynne Grace	SmackDown	8	Lash Legend	14:47	3
+9	Becky Lynch	Raw	7	Nattie	07:35	1
+10	Sol Ruca	NXT	28	Tiffany Stratton	50:47	1
+11	Roxanne Perez	Raw	12	Rhea Ripley	22:12	0
+12	Maxxine Dupri	Raw	6	Becky Lynch	02:47	0
+13	Nattie	Raw	13	Liv Morgan	23:01	1
+14	Liv Morgan	Raw	—	Winner	43:50	3
+15	Lash Legend	SmackDown	25	Rhea Ripley	38:46	5
+16	Zelina	SmackDown	10	Giulia	10:54	0
+17	Raquel Rodriguez	Raw	27	Liv Morgan	35:29	2
+18	Chelsea Green	SmackDown	11	Rhea Ripley	08:35	0
+19	Giulia	SmackDown	14	Lyra Valkyria	15:15	1
+20	Iyo Sky	Raw	24	Lash Legend	27:31	1
+21	Asuka	Raw	15	Kairi Sane	14:36	0
+22	Rhea Ripley	Raw	26	Raquel Rodriguez	25:40	3
+23	Bayley	Raw	18	Nikki Bella	16:22	0
+24	Jacy Jayne	NXT	20	Sol Ruca	16:11	1
+25	Nikki Bella	Raw (HOF)	21	Lash Legend	14:02	1
+26	Lyra Valkyria	Raw	17	Brie Bella	10:44	1
+27	Kelani Jordan	NXT	19	Jacy Jayne	09:22	0
+28	Kairi Sane	Raw	16	Iyo Sky	01:36	1
+29	Brie Bella	HOF	22	Lash Legend	06:50	1
+30	Tiffany Stratton	SmackDown	29	Liv Morgan	12:48	1

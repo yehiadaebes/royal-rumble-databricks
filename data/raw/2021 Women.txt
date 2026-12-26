@@ -1,0 +1,32 @@
+Draw	Entrant	Brand/
+Status	Order	Eliminated by	Time[46]	Eliminations
+1	Bayley	SmackDown	12	Bianca Belair	29:08	1
+2	Naomi	Raw	22	Nia Jax and Shayna Baszler	47:39	0
+3	Bianca Belair	SmackDown	—	Winner	56:49	4
+4	Billie Kay	SmackDown	3	Ruby Riott and Liv Morgan	08:11	1
+5	Shotzi Blackheart	NXT	1	Shayna Baszler	03:46	0
+6	Shayna Baszler	Raw	24	Nia Jax	41:46	6
+7	Toni Storm	NXT	4	Rhea Ripley	11:21	0
+8	Jillian Hall	Unaffiliated	2	Billie Kay	08:03	0
+9	Ruby Riott	SmackDown	7	Bayley	10:53	1
+10	Victoria	Unbranded	5	Shayna Baszler	07:15	0
+11	Peyton Royce	Raw	10	Charlotte Flair	13:40	1
+12	Santana Garrett	NXT	6	Rhea Ripley	04:32	0
+13	Liv Morgan	SmackDown	8	Peyton Royce	06:37	1
+14	Rhea Ripley	NXT	29	Bianca Belair	39:06	7
+15	Charlotte Flair	Raw	28	Rhea Ripley and Bianca Belair	33:47	1
+16	Dana Brooke	Raw	9	Rhea Ripley	02:58	0
+17	Torrie Wilson	HOF	11	Shayna Baszler	03:59	0
+18	Lacey Evans	Raw	20	Shayna Baszler	19:21	1
+19	Mickie James	Raw	14	Lacey Evans	07:20	0
+20	Nikki Cross	Raw	17	Carmella	07:37	0
+21	Alicia Fox[b]	Unaffiliated	13	Mandy Rose	01:48	0
+22	Mandy Rose	Raw	16	Rhea Ripley	03:49	1
+23	Dakota Kai	NXT	15	Rhea Ripley	02:06	0
+24	Carmella	SmackDown	18	Herself	00:47	1
+25	Tamina	SmackDown	23	Nia Jax and Shayna Baszler	08:31	0
+26	Lana	Raw	26	Natalya	09:58	1
+27	Alexa Bliss	Raw	19	Rhea Ripley	01:02	0
+28	Ember Moon	NXT	21	Nia Jax	01:51	0
+29	Nia Jax	Raw	25	Lana	02:44	4
+30	Natalya	SmackDown	27	Bianca Belair	02:00	1

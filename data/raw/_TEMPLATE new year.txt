@@ -1,0 +1,4 @@
+No.	Superstar	Eliminated	Eliminated By	Time
+1	Example Wrestler A	Example Wrestler B, Example Wrestler C	Winner	0:31:15
+2	Example Wrestler B		Example Wrestler A	0:12:40
+3	Example Wrestler C		Example Wrestler A and Example Wrestler B	0:05:02

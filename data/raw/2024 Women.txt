@@ -1,0 +1,31 @@
+Draw	Entrant	Brand/Status	Order	Eliminated by	Time[44]	Elimination(s)
+1	Natalya	Raw	3	Tegan Nox	20:57	0
+2	Naomi	Unaffiliated	25	Jade Cargill	1:02:18[i]	2
+3	Bayley	SmackDown	—	Winner	1:03:03[i]	7
+4	Candice LeRae	Raw	2	Bayley, Asuka, and Kairi Sane	15:23	0
+5	Jordynne Grace	TNA	7	Bianca Belair	19:10	0
+6	Indi Hartwell	Raw	1	Bayley	03:23	0
+7	Asuka	SmackDown	6	Katana Chance and Kayden Carter	12:59	1
+8	Ivy Nile	Raw	10	Nia Jax	23:27	0
+9	Katana Chance	Raw	13	Nia Jax	25:48	1
+10	Bianca Belair	SmackDown	26	Bayley	47:46	1
+11	Kairi Sane	SmackDown	5	Kayden Carter	05:00	1
+12	Tegan Nox	Raw	4	Bayley	01:22	1
+13	Kayden Carter	Raw	8	Piper Niven	11:48	2
+14	Chelsea Green	Raw	14	Becky Lynch	17:32	0
+15	Piper Niven	Raw	12	Nia Jax	12:39	1
+16	Xia Li	Raw	9	Nia Jax	06:46	0
+17	Zelina Vega	SmackDown	17	Shayna Baszler and Zoey Stark	20:00	0
+18	Maxxine Dupri	Raw	11	Bayley	06:39	0
+19	Nia Jax	Raw	21	Jade Cargill	20:15	8
+20	Shotzi	SmackDown	20	Nia Jax	15:14	0
+21	Becky Lynch	Raw	24	Jade Cargill and Naomi	22:29	1
+22	Alba Fyre	SmackDown	16	Naomi	06:21	0
+23	Shayna Baszler	Raw	18	Nia Jax	08:27	1
+24	Valhalla	Raw	15	Nia Jax	00:05	0
+25	Michin	SmackDown	19	Nia Jax	05:02	0
+26	Zoey Stark	Raw	22	Liv Morgan	09:58	1
+27	Roxanne Perez	NXT	23	Tiffany Stratton	08:29	0
+28	Jade Cargill	Unaffiliated	28	Liv Morgan	11:03	3
+29	Tiffany Stratton	NXT	27	Bayley	06:52	1
+30	Liv Morgan	Raw	29	Bayley	06:26	2

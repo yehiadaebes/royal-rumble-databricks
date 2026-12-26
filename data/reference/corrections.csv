@@ -1,0 +1,12 @@
+year,match_type,entry_no,field,old_value,new_value,reason,source
+2019,Women,13,eliminated_by,Charlotte Flair,Becky Lynch,Listed as eliminating herself. Becky Lynch eliminated her last to win,Wikipedia: Royal Rumble (2019)
+2020,Men,5,eliminated_by,,Brock Lesnar,Name lost when the table was copied,WWE.com: 2020 men's match results
+2020,Men,6,eliminated_by,,Brock Lesnar,Name lost when the table was copied,WWE.com: 2020 men's match results
+2020,Men,9,eliminated_by,,Brock Lesnar,Name lost when the table was copied,WWE.com: 2020 men's match results
+2020,Men,29,eliminated_by,,Seth Rollins,Name lost when the table was copied,WWE.com: 2020 men's match results
+1997,Men,21,ring_time,00:29,21:12,"Eliminated last, so 29 seconds is impossible",Wikipedia: Royal Rumble (1997)
+2003,Men,18,ring_time,09:38,19:45,Shorter than men who entered later and left earlier,Wikipedia: Royal Rumble (2003)
+2013,Men,4,ring_time,11:04,21:18,About ten minutes short of two other sources,Wikipedia: Royal Rumble (2013)
+2019,Women,14,ring_time,06:50,17:00,Shorter than women who entered later and left earlier,Wikipedia: Royal Rumble (2019)
+2011,Men,34,ring_time,02;50,02:50,Typing error,Same source
+2024,Men,22,eliminations,1,0,"He eliminated himself, which does not count",WWE.com: 2024 match stats

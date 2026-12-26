@@ -1,0 +1,31 @@
+Draw	Entrant	Brand/Status	Order	Eliminated by	Time[44]	Elimination(s)
+1	Iyo Sky	Raw	21	Nia Jax	1:06:45	1
+2	Liv Morgan	Raw	24	Nia Jax	1:07:00	2
+3	Roxanne Perez	NXT	29	Charlotte Flair	1:07:47[a]	1
+4	Lyra Valkyria	Raw	2	Ivy Nile	16:13	0
+5	Chelsea Green	SmackDown	9	Piper Niven	26:52	2
+6	B-Fab	SmackDown	1	Chelsea Green	07:20	0
+7	Ivy Nile	Raw	3	Maxxine Dupri	16:29	1
+8	Zoey Stark	Raw	5	Bianca Belair and Naomi	16:58	1
+9	Lash Legend	NXT	8	Chelsea Green	19:22	0
+10	Bianca Belair	SmackDown	23	Nia Jax	49:17	1
+11	Shayna Baszler	Raw	6	Bayley	10:12	1
+12	Bayley	Raw	26	Nikki Bella	46:59	1
+13	Sonya Deville	Raw	7	Iyo Sky	06:04	1
+14	Maxxine Dupri	Raw	4	Pure Fusion Collective[b]	01:20	1
+15	Naomi	SmackDown	20	Nia Jax	38:04	1
+16	Jaida Parker	NXT	10	Jordynne Grace	06:54	0
+17	Piper Niven	SmackDown	14	Charlotte Flair	24:10	1
+18	Natalya	Raw	11	Liv Morgan	17:14	0
+19	Jordynne Grace	Unaffiliated	15	Giulia	22:41	1
+20	Michin	SmackDown	13	Charlotte Flair	16:59	0
+21	Alexa Bliss	SmackDown	12	Liv Morgan	11:01	0
+22	Zelina Vega	SmackDown	16	Nia Jax[c]	18:04	0
+23	Candice LeRae	SmackDown	17	Trish Stratus	16:32	0
+24	Stephanie Vaquer	NXT	19	Nia Jax	19:02	0
+25	Trish Stratus	HOF	18	Nia Jax	13:13	1
+26	Raquel Rodriguez	Raw	22	Nia Jax	15:02	0
+27	Charlotte Flair	SmackDown	—	Winner[d]	15:04	4
+28	Giulia	NXT	25	Roxanne Perez	10:08	1
+29	Nia Jax	SmackDown	28	Charlotte Flair	08:13	9
+30	Nikki Bella	HOF	27	Nia Jax	03:04	1

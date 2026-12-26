@@ -1,0 +1,31 @@
+Draw	Entrant	Brand/Status	Order	Eliminated by	Time[44]	Elimination(s)
+1	Rey Mysterio	Raw (HOF)	6	Jacob Fatu	24:41	0
+2	Penta	Raw	14	Finn Bálor	42:05	1
+3	Chad Gable	Raw	5	Jacob Fatu	21:38	0
+4	Carmelo Hayes	SmackDown	1	Bron Breakker	06:59	0
+5	Santos Escobar	SmackDown	2	Bron Breakker	05:42	0
+6	Otis	Raw	3	Bron Breakker and IShowSpeed	09:43	1
+7	Bron Breakker	Raw	12	Roman Reigns	22:26	3
+8	IShowSpeed[e]	Celebrity	4	Otis[f]	00:56	1
+9	Sheamus	Raw	10	Roman Reigns	15:38	0
+10	Jimmy Uso	SmackDown	13	Jacob Fatu	15:34	0
+11	Andrade	SmackDown	7	Jacob Fatu	03:17	0
+12	Jacob Fatu	SmackDown	16	Braun Strowman	24:16	4
+13	Ludwig Kaiser	Raw	8	Penta	00:06	0
+14	The Miz	SmackDown	9	Joe Hendry	05:25	0
+15	Joe Hendry	TNA	11	Roman Reigns	03:35	1
+16	Roman Reigns	SmackDown	26	CM Punk	37:15	3
+17	Drew McIntyre	Raw	21	Damian Priest	26:55	0
+18	Finn Bálor	Raw	18	John Cena	11:10	1
+19	Shinsuke Nakamura	SmackDown	15	Jey Uso	03:17	0
+20	Jey Uso	Raw	—	Winner	36:59	3
+21	AJ Styles	SmackDown	24	Logan Paul	21:02	1
+22	Braun Strowman	SmackDown	17	John Cena	02:12	1
+23	John Cena	Unaffiliated	29	Jey Uso	30:31	3
+24	CM Punk	Raw	27	Logan Paul	18:46	2
+25	Seth "Freakin" Rollins	Raw	25	CM Punk	17:14	0
+26	"Dirty" Dominik Mysterio	Raw	19	Damian Priest	04:09	0
+27	Sami Zayn	Raw	20	Jey Uso	05:22	0
+28	Damian Priest	SmackDown	22	LA Knight	06:14	2
+29	LA Knight	SmackDown	23	AJ Styles	05:06	1
+30	Logan Paul	Raw	28	John Cena	11:19	2

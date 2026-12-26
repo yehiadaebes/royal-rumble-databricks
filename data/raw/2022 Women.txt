@@ -1,0 +1,31 @@
+Draw	Entrant	Brand/Status	Order	Eliminated by	Time[41]	Elimination(s)
+1	Sasha Banks	SmackDown	3	Queen Zelina	09:44	2
+2	Melina	Unaffiliated	1	Sasha Banks	00:53	0
+3	Tamina	Raw	5	Natalya	16:41	0
+4	Kelly Kelly	Unaffiliated	2	Sasha Banks	01:05	0
+5	Aliyah	SmackDown	10	Charlotte Flair	22:50	0
+6	Liv Morgan	Raw	17	Brie Bella	37:20	0
+7	Queen Zelina	Raw	9	Rhea Ripley	17:25	1
+8	Bianca Belair	Raw	28	Charlotte Flair	47:30	1
+9	Dana Brooke	Raw	4	Michelle McCool	02:12	0
+10	Michelle McCool	Unaffiliated	13	Mickie James	20:50	1
+11	Sonya Deville	Unbranded	7	Naomi	02:00	2
+12	Natalya	SmackDown	24	Bianca Belair	36:17	2
+13	Cameron	Unaffiliated	6	Sonya Deville	00:51	0
+14	Naomi	SmackDown	11	Sonya Deville[a]	07:18	1
+15	Carmella	Raw	8	Rhea Ripley	00:50	0
+16	Rhea Ripley	Raw	26	Charlotte Flair	30:59	3
+17	Charlotte Flair	SmackDown	29	Ronda Rousey	31:23	5
+18	Ivory	HOF	12	Rhea Ripley	00:25	0
+19	Brie Bella	HOF	22	Ronda Rousey	19:21	3
+20	Mickie James	Impact	18	Lita	11:40	1
+21	Alicia Fox	Unaffiliated	15	Nikki Bella	06:30	0
+22	Nikki A.S.H.	Raw	20	Ronda Rousey	12:13	1
+23	Summer Rae	Unaffiliated	14	Natalya	00:52	0
+24	Nikki Bella	HOF	21	Brie Bella	08:40	2
+25	Sarah Logan	Unaffiliated	16	Brie Bella and Nikki Bella	00:43	0
+26	Lita	HOF	25	Charlotte Flair	10:21	1
+27	Mighty Molly	HOF	19	Nikki A.S.H.	00:20	0
+28	Ronda Rousey	Unaffiliated	—	Winner	10:16	4
+29	Shotzi	SmackDown	23	Ronda Rousey	02:56	0
+30	Shayna Baszler	SmackDown	27	Charlotte Flair	05:31	0

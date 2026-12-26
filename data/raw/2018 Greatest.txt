@@ -1,0 +1,51 @@
+#	Entrance	#	Elimination	Ring Time
+1	Daniel Bryan	48	Big Cass	76:06
+2	Dolph Ziggler	12	Kurt Angle	21:44
+3	Sin Cara II	1	Dolph Ziggler	01:18
+4	Curtis Axel	2	Mark Henry	02:00
+5	Mark Henry	5	Daniel Bryan & Dolph Ziggler	03:27
+6	Mike Kanellis	3	Mark Henry	00:02
+7	Hiroki Sumi	4	Mark Henry	00:46
+8	Viktor	6	Daniel Bryan	00:51
+9	Kofi Kingston	14	Elias	16:34
+10	Tony Nese	9	Kofi Kingston & Xavier Woods	07:13
+11	Dash Wilder	7	Daniel Bryan & Hornswoggle	01:26
+12	Hornswoggle	8	Tony Nese	01:00
+13	Primo Colon	11	Kurt Angle	05:10
+14	Xavier Woods	15	Elias	09:56
+15	Bo Dallas	10	Kurt Angle	01:34
+16	Kurt Angle	16	Elias	07:59
+17	Scott Dawson	19	Bobby Roode	11:44
+18	Goldust	18	Bobby Roode	10:04
+19	Konnor	13	Elias	02:25
+20	Elias	41	Bobby Lashley	34:04
+21	Luke Gallows	20	Rey Mysterio	09:16
+22	Rhyno	25	Roderick Strong	16:22
+23	Drew Gulak	17	Tucker Knight	01:47
+24	Tucker Knight	23	Big E	10:08
+25	Bobby Roode	29	Baron Corbin	17:44
+26	Fandango	21	Mojo Rawley	03:42
+27	Chad Gable	24	Apollo Crews	08:17
+28	Rey Mysterio	37	Baron Corbin	20:25
+29	Mojo Rawley	27	Randy Orton	08:52
+30	Tyler Breeze	22	Mojo Rawley	00:16
+31	Big E	33	Braun Strowman	13:59
+32	Karl Anderson	26	Randy Orton	04:25
+33	Apollo Crews	28	Randy Orton	03:26
+34	Roderick Strong	30	Baron Corbin	03:59
+35	Randy Orton	39	Elias	10:58
+36	Heath Slater	34	Braun Strowman	07:38
+37	Babatunde	31	Braun Strowman	05:53
+38	Baron Corbin	38	Randy Orton	07:08
+39	Titus O’Neil	35	Braun Strowman	04:42
+40	Dan Matha	32	Braun Strowman	02:01
+41	Braun Strowman	--	WINNER	22:14
+42	Tye Dillinger	36	Braun Strowman	00:29
+43	Curt Hawkins	40	Braun Strowman	00:20
+44	Bobby Lashley	45	Braun Strowman	14:38
+45	The Great Khali	42	Braun Strowman & Bobby Lashley	00:31
+46	Kevin Owens	47	Braun Strowman	10:43
+47	Shane McMahon	44	Braun Strowman	08:07
+48	Shelton Benjamin	43	Chris Jericho	04:23
+49	Big Cass	49	Braun Strowman	07:23
+50	Chris Jericho	46	Braun Strowman	03:18

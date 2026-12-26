@@ -1,0 +1,31 @@
+#	Entrance	#	Elimination	Ring Time
+1	Lacey Evans	11	Charlotte Flair	29:22
+2	Natalya	23	Nia Jax	56:02
+3	Mandy Rose	9	Naomi	25:53
+4	Liv Morgan	1	Natalya	00:09
+5	Mickie James	2	Tamina	11:37
+6	Ember Moon	24	Alexa Bliss	52:45
+7	Billie Kay	5	Lacey Evans	09:15
+8	Nikki Cross	3	Peyton Royce & Billie Kay	08:52
+9	Peyton Royce	4	Lacey Evans	08:36
+10	Tamina	7	Charlotte Flair	08:26
+11	Xia Li	6	Charlotte Flair	04:52
+12	Sarah Logan	8	Kairi Sane & Natalya	05:37
+13	Charlotte Flair	29	Charlotte Flair	50:02
+14	Kairi Sane	15	Ruby Riott	06:50
+15	Maria Kanellis	12	Alicia Fox	08:10
+16	Naomi	10	Mandy Rose	01:25
+17	Candice LeRae	14	Ruby Riott	09:29
+18	Alicia Fox	13	Ruby Riott	08:53
+19	Kacy Catanzaro	16	Rhea Ripley	10:44
+20	Zelina Vega	18	Rhea Ripley	11:43
+21	Ruby Riott	20	Bayley	13:08
+22	Dana Brooke	17	Rhea Ripley	07:18
+23	Io Shirai	22	Nia Jax	13:21
+24	Rhea Ripley	21	Bayley	07:57
+25	Sonya Deville	19	Alexa Bliss	04:26
+26	Alexa Bliss	25	Bayley & Carmella	12:58
+27	Bayley	27	Nia Jax	14:18
+28	Becky Lynch	--	WINNER	13:20
+29	Nia Jax	28	Becky Lynch	11:58
+30	Carmella	26	Charlotte Flair	07:12

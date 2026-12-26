@@ -1,0 +1,31 @@
+Draw	Entrant	Brand/Status	Order	Eliminated by	Time[44]	Elimination(s)
+1	Jey Uso	Raw	23	Gunther	50:55	1
+2	Jimmy Uso	SmackDown	12	Bron Breakker	34:09	0
+3	Grayson Waller	SmackDown	1	Carmelo Hayes	04:05	0
+4	Andrade	Unaffiliated	8	Bronson Reed	22:59	0
+5	Carmelo Hayes	NXT	6	Finn Bálor	17:06	1
+6	Shinsuke Nakamura	Raw	9	Cody Rhodes	20:51	0
+7	Santos Escobar	SmackDown	2	Carlito	06:37	0
+8	Karrion Kross	SmackDown	4	Bobby Lashley	06:20	1
+9	"Dirty" Dominik Mysterio	Raw	21	CM Punk	33:19	1
+10	Carlito	SmackDown	3	Bobby Lashley	02:23	1
+11	Bobby Lashley	SmackDown	5	Karrion Kross[i]	01:34	2
+12	Ludwig Kaiser	Raw	10	Kofi Kingston	09:29	0
+13	Austin Theory	SmackDown	7	Cody Rhodes	03:58	0
+14	Finn Bálor	Raw	13	Bron Breakker	11:21	1
+15	Cody Rhodes	Raw	—	Winner	43:21	4
+16	Bronson Reed	Raw	14	Omos	10:39	1
+17	Kofi Kingston	Raw	11	Gunther	03:34	1
+18	Gunther	Raw	28	Cody Rhodes	30:10	3
+19	Ivar	Raw	15	Bron Breakker	04:57	0
+20	Bron Breakker[ii]	NXT	18	"Dirty" Dominik Mysterio	05:19	4
+21	Omos	Unaffiliated	17	Bron Breakker	02:43	1
+22	Pat McAfee	Unaffiliated	16	Himself	00:38	1
+23	JD McDonagh	Raw	19	Jey Uso	00:03	0
+24	R-Truth	Raw	20	Damian Priest	02:56	0
+25	The Miz	Raw	22	Gunther	06:06	0
+26	Damian Priest	Raw	25	Sami Zayn	10:24	1
+27	CM Punk	Raw	29	Cody Rhodes	21:45	2
+28	Ricochet	Raw	24	Drew McIntyre	05:10	0
+29	Drew McIntyre	Raw	27	CM Punk	09:52	2
+30	Sami Zayn	Raw	26	Drew McIntyre	03:19	1

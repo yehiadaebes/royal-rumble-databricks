@@ -1,0 +1,32 @@
+Draw	Entrant	Brand/
+Status	Order	Eliminated by	Time[48]	Eliminations
+1	Edge	HOF	—	Winner	58:30	3
+2	Randy Orton	Raw	29	Edge	58:30	0
+3	Sami Zayn	SmackDown	2	Big E	13:04	0
+4	Mustafa Ali	Raw	4	Big E	13:18	1
+5	Jeff Hardy	Raw	1	Dolph Ziggler	03:25	0
+6	Dolph Ziggler	SmackDown	9	Kane	20:30	1
+7	Shinsuke Nakamura	SmackDown	12	King Corbin	22:01	0
+8	Carlito	Unaffiliated	5	Elias	08:26	0
+9	Xavier Woods	Raw	3	Mustafa Ali	03:42	0
+10	Big E	SmackDown	19	Omos[c]	29:45	4
+11	John Morrison	Raw	7	Damian Priest	08:14	0
+12	Ricochet	Raw	10	Kane	11:37	0
+13	Elias	Raw	6	Damian Priest	02:30	1
+14	Damian Priest	NXT	16	Bobby Lashley	15:34	4
+15	The Miz	Raw	8	Damian Priest	01:02	0
+16	Riddle	Raw	25	Seth Rollins	31:17	1
+17	Daniel Bryan	SmackDown	24	Seth Rollins	28:50	1
+18	Kane	Unaffiliated	11	Damian Priest	01:51	2
+19	King Corbin	SmackDown	14	Dominik Mysterio	03:34	2
+20	Otis	SmackDown	13	King Corbin	00:53	0
+21	Dominik Mysterio	SmackDown	15	Bobby Lashley	02:00	1
+22	Bobby Lashley	Raw	18	Big E, Christian, Daniel Bryan, and Riddle	04:03	3
+23	Hurricane Helms	Unaffiliated	17	Big E and Bobby Lashley	00:30	0
+24	Christian	Unaffiliated	27	Seth Rollins	18:12	1
+25	AJ Styles	Raw	23	Braun Strowman	10:27	0
+26	Rey Mysterio	SmackDown	20	Omos[c]	03:47	0
+27	Sheamus	Raw	22	Braun Strowman	05:56	0
+28	Cesaro	SmackDown	21	Braun Strowman	04:10	0
+29	Seth Rollins	SmackDown	28	Edge	08:48	4
+30	Braun Strowman	Raw	26	Edge and Seth Rollins	07:24	3

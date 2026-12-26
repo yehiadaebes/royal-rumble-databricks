@@ -1,0 +1,31 @@
+Draw	Entrant	Brand/Status	Order	Eliminated by	Time[58][i]	Elimination(s)
+1	Rhea Ripley	Raw	—	Winner	1:01:08	7
+2	Liv Morgan	SmackDown	29	Rhea Ripley	1:01:08	3
+3	Dana Brooke	Raw	2	Damage CTRL[ii]	11:43	0
+4	Emma	SmackDown	3	Dakota Kai	10:12	0
+5	Shayna Baszler	SmackDown	6	Damage CTRL[ii]	13:28	0
+6	Bayley	Raw	13	Liv Morgan	27:09	5
+7	B-Fab	SmackDown	1	Rhea Ripley	00:36	0
+8	Roxanne Perez	NXT	4	Damage CTRL[ii]	04:34	0
+9	Dakota Kai	Raw	10	Becky Lynch	22:20	5
+10	Iyo Sky	Raw	11	Becky Lynch	20:49	5
+11	Natalya	SmackDown	5	Damage CTRL[ii]	03:08	0
+12	Candice LeRae	Raw	7	Iyo Sky	05:11	0
+13	Zoey Stark	NXT	16	Sonya Deville	26:34	0
+14	Xia Li	SmackDown	14	Zelina Vega	15:30	0
+15	Becky Lynch	Raw	12	Bayley	10:45	2
+16	Tegan Nox	SmackDown	8	Asuka	03:41	0
+17	Asuka	Raw	28	Rhea Ripley	33:15	3
+18	Piper Niven	Raw	25	Raquel Rodriguez	28:05	2
+19	Tamina	Raw	15	Michelle McCool	11:58	0
+20	Chelsea Green	Unbranded	9	Rhea Ripley	00:05	0
+21	Zelina Vega	SmackDown	17	Lacey Evans	11:30	1
+22	Raquel Rodriguez	SmackDown	26	Rhea Ripley	20:40	3
+23	Mia Yim	Raw	24	Piper Niven	17:44	2
+24	Lacey Evans	SmackDown	20	Raquel Rodriguez	14:05	2
+25	Michelle McCool	Unaffiliated	22	Rhea Ripley	13:53	2
+26	Indi Hartwell	NXT	18	Sonya Deville	04:51	0
+27	Sonya Deville	SmackDown	21	Asuka	10:17	3
+28	Shotzi	SmackDown	23	Mia Yim	08:39	1
+29	Nikki Cross	Raw	27	Liv Morgan	09:16	1
+30	Nia Jax	Unaffiliated	19	11 women[iii]	01:57	0

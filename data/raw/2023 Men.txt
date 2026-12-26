@@ -1,0 +1,31 @@
+Draw	Entrant	Brand/Status	Order	Eliminated by	Time[55][a]	Elimination(s)
+1	Gunther	SmackDown	29	Cody Rhodes	1:11:40[b]	5
+2	Sheamus	SmackDown	21	Gunther	52:33	3
+3	The Miz	Raw	1	Sheamus	04:23	0
+4	Kofi Kingston	SmackDown	4	Gunther	14:51	0
+5	Johnny Gargano	Raw	14	Dominik Mysterio and Finn Bálor	29:57	0
+6	Xavier Woods	SmackDown	3	Gunther	10:29	0
+7	Karrion Kross	SmackDown	2	Drew McIntyre	04:11	0
+8	Chad Gable	Raw	7	Brock Lesnar	08:42	0
+9	Drew McIntyre	SmackDown	22	Gunther	39:10	4
+10	Santos Escobar	SmackDown	5	Brock Lesnar	04:56	0
+11	Angelo Dawkins	Raw	6	Brock Lesnar	02:28	0
+12	Brock Lesnar	Unaffiliated	8	Bobby Lashley	02:28	3
+13	Bobby Lashley	Raw	11	Seth "Freakin" Rollins	07:14	1
+14	Baron Corbin	Raw	9	Seth "Freakin" Rollins	00:07	0
+15	Seth "Freakin" Rollins	Raw	27	Logan Paul	37:18	2
+16	Otis	Raw	12	Drew McIntyre and Sheamus	03:08	0
+17	Rey Mysterio	SmackDown	10	Unable to compete[c]	00:00	0
+18	Dominik Mysterio	Raw	23	Cody Rhodes	25:44	1
+19	Elias	Raw	13	Drew McIntyre and Sheamus	00:39	0
+20	Finn Bálor	Raw	18	Edge	07:45	2
+21	Booker T	NXT (HOF)	15	Gunther	00:42	0
+22	Damian Priest	Raw	17	Edge	04:03	1
+23	Montez Ford	Raw	16	Damian Priest	00:44	0
+24	Edge	Raw (HOF)	19	Finn Bálor[d]	01:04	2
+25	Austin Theory	Raw	26	Cody Rhodes	15:39	1
+26	Omos	Raw	20	Braun Strowman	02:26	0
+27	Braun Strowman	SmackDown	24	Cody Rhodes	11:12	1
+28	Ricochet	SmackDown	25	Austin Theory	09:14	0
+29	Logan Paul	Unaffiliated	28	Cody Rhodes	10:57	1
+30	Cody Rhodes	Raw	—	Winner	15:08	5

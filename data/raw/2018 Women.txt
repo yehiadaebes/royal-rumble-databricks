@@ -1,0 +1,31 @@
+#	Entrance	#	Elimination	Ring Time
+1	Sasha Banks	27	Nikkie & Brie Bella	54:46
+2	Becky Lynch	14	Ruby Riott	30:54
+3	Sarah Logan	7	Molly Holly	16:30
+4	Mandy Rose	1	Lita	03:52
+5	Lita	3	Becky Lynch	05:51
+6	Kairi Sane	4	Dana Brooke	04:49
+7	Tamina	2	Lita	01:34
+8	Dana Brooke	5	Torrie Wilson	02:59
+9	Torrie Wilson	6	Sonya Deville	03:04
+10	Sonya Deville	8	Michelle McCool	06:41
+11	Liv Morgan	9	Michelle McCool	05:12
+12	Molly Holly	10	Michelle McCool	04:04
+13	Lana	11	Michelle McCool	02:54
+14	Michelle McCool	13	Natalya	08:38
+15	Ruby Riott	17	Nia Jax	11:32
+16	Vickie Guerrero	12	Banks, Lynch, Riott, McCool	00:57
+17	Carmella	21	Nikki Bella	18:45
+18	Natalya	25	Trish Stratus	25:34
+19	Kelly Kelly	16	Nia Jax	05:02
+20	Naomi	18	Nia Jax	06:49
+21	Jacqueline	15	Nia Jax	01:52
+22	Nia Jax	23	N. Bella, B. Bellas, Asuka, Stratus, Bayley, Banks, Natalya	17:56
+23	Ember Moon	20	Asuka	06:14
+24	Beth Phoenix	19	Natalya	02:22
+25	Asuka	--	WINNER	19:41
+26	Mickie James	22	Trish Stratus	08:24
+27	Nikki Bella	29	Asuka	16:30
+28	Brie Bella	28	Nikki Bella	11:58
+29	Bayley	24	Sasha Banks	05:04
+30	Trish Stratus	26	Sasha Banks	05:36

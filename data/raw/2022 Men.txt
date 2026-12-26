@@ -1,0 +1,31 @@
+Draw	Entrant	Brand/Status	Order	Eliminated by	Time[45]	Elimination(s)
+1	AJ Styles	Raw	14	Madcap Moss	29:06	6
+2	Shinsuke Nakamura	SmackDown	2	AJ Styles	05:51	0
+3	Austin Theory	Raw	11	AJ Styles	22:06	1
+4	Robert Roode	Raw	1	AJ Styles	00:54	0
+5	Ridge Holland	SmackDown	12	AJ Styles	19:11	1
+6	Montez Ford	Raw	6	Omos	09:10	0
+7	Damian Priest	Raw	7	Omos	11:04	0
+8	Sami Zayn	SmackDown	4	AJ Styles	03:17	1
+9	Johnny Knoxville	Celebrity	3	Sami Zayn	01:26	0
+10	Angelo Dawkins	Raw	5	Omos	02:15	0
+11	Omos	Raw	8	AJ Styles, Austin Theory, Chad Gable, Dominik Mysterio, Ricochet, and Ridge Holland	04:24	3
+12	Ricochet	SmackDown	9	Happy Corbin	04:23	1
+13	Chad Gable	Raw	13	Rick Boogs	08:18	1
+14	Dominik Mysterio	Raw	10	Happy Corbin	03:44	1
+15	Happy Corbin	SmackDown	17	Drew McIntyre	10:47	3
+16	Dolph Ziggler	Raw	20	Bad Bunny	20:46	0
+17	Sheamus	SmackDown	19	Bad Bunny	17:55	0
+18	Rick Boogs	SmackDown	15	Happy Corbin	04:33	1
+19	Madcap Moss	SmackDown	16	Drew McIntyre	04:24	1
+20	Riddle	Raw	27	Brock Lesnar	19:46	2
+21	Drew McIntyre	SmackDown	29	Brock Lesnar	19:18	2
+22	Kevin Owens	Raw	22	Shane McMahon	11:13	1
+23	Rey Mysterio	Raw	21	Otis	09:05	0
+24	Kofi Kingston	SmackDown	18	Kevin Owens	00:21	0
+25	Otis	Raw	24	Riddle and Randy Orton	08:52	1
+26	Big E	SmackDown	23	Riddle and Randy Orton	06:37	0
+27	Bad Bunny	Celebrity	26	Brock Lesnar	07:41	2
+28	Shane McMahon	Unaffiliated	28	Brock Lesnar	05:38	1
+29	Randy Orton	Raw	25	Brock Lesnar	02:21	2
+30	Brock Lesnar	Unaffiliated	—	Winner	02:32	5
